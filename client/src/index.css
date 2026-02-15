@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  --bg-1: #f8fafc;
+  --bg-2: #eef2f7;
+  --text-primary: #0f172a;
+  --text-muted: #475569;
+  --brand: #0f766e;
+  --brand-strong: #115e59;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: var(--text-primary);
+  background:
+    radial-gradient(circle at 12% 15%, #dbeafe 0%, transparent 30%),
+    radial-gradient(circle at 85% 5%, #e2e8f0 0%, transparent 25%),
+    linear-gradient(180deg, var(--bg-1), var(--bg-2));
+}
+
+@layer components {
+  .surface-card {
+    @apply rounded-2xl border border-slate-200/80 bg-white/90 shadow-[0_18px_45px_-30px_rgba(15,23,42,0.55)] backdrop-blur;
+  }
+
+  .input-field {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm text-slate-800 outline-none transition focus:border-slate-400 focus:ring-2 focus:ring-slate-200;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-xl bg-teal-700 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-teal-800 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-50;
+  }
+
+  .subtle-hover {
+    @apply transition duration-200 hover:-translate-y-0.5 hover:shadow-[0_20px_42px_-28px_rgba(15,23,42,0.55)];
+  }
+}

@@ -1,0 +1,19 @@
+# Root
+.env
+server/.env
+client/.env
+
+# Node
+node_modules
+client/node_modules
+server/node_modules
+
+# Build outputs
+client/dist
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
